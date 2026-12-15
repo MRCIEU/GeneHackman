@@ -1,0 +1,19 @@
+bibentry(
+  bibtype = "Article",
+  title = "GeneHackman: a reproducible pipeline suite for multi-trait and cross-ancestry post-GWAS synthesis",
+  author = c(
+    person("Andrew R.", "Elmore"),
+    person("Nicholas", "Sunderland"),
+    person("Tom R.", "Gaunt"),
+    person("Gibran", "Hemani"),
+    person("Lavinia", "Paternoster")
+  ),
+  journal = "BMC Bioinformatics",
+  year = "2026",
+  doi = "10.1186/s12859-026-06803-7",
+  textVersion = paste(
+    "Elmore AR, Sunderland N, Gaunt TR, Hemani G, Paternoster L.",
+    "GeneHackman: a reproducible pipeline suite for multi-trait and cross-ancestry post-GWAS synthesis.",
+    "BMC Bioinformatics. 2026. https://doi.org/10.1186/s12859-026-06803-7"
+  )
+)

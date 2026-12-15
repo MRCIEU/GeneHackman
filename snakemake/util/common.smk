@@ -589,7 +589,7 @@ def onsuccess(pipeline_name, files_created=list(), results_file=None, is_test=Fa
         print("\n---------------------")
         print("PLEASE VIEW THIS HTML FILE FOR A SUMMARY OF RESULTS:")
         print(f"{results_file}.")
-        print(f"\n\n\033[1;35;40m Please do us a favour and cite this pipeline: https://doi.org/10.5281/zenodo.10624713 \033[0m\n")
+        print(f"\n\n\033[1;35;40m Please do us a favour and cite this pipeline: Elmore et al. (2026) BMC Bioinformatics, https://doi.org/10.1186/s12859-026-06803-7 \033[0m\n")
 
     update_google_sheet(pipeline_name, succeeded=True, is_test=is_test)
 

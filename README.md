@@ -8,7 +8,7 @@ GeneHackman is a reproducible workflow suite for genetic epidemiology from GWAS 
 
 The workflows are implemented in [Snakemake](https://snakemake.readthedocs.io/) and executed inside a pinned [Docker / Apptainer image](https://hub.docker.com/repository/docker/mrcieu/genehackman/general) so that the same steps can run on a Linux server or a batch scheduler (ex. Slurm). Analysis logic lives in an R package and companion scripts; reference panels (1000 Genomes LD, liftover chains, LDSC weights) and optional QTL panels are fetched separately.
 
-GeneHackman accompanies an application note: each pipeline corresponds to a distinct analysis scenario, with YAML configuration, documented inputs and outputs, and end-to-end tests on small public example data.
+GeneHackman is described in an application note in [BMC Bioinformatics](https://doi.org/10.1186/s12859-026-06803-7): each pipeline corresponds to a distinct analysis scenario, with YAML configuration, documented inputs and outputs, and end-to-end tests on small public example data.
 
 **Why use it**
 
@@ -16,7 +16,23 @@ GeneHackman accompanies an application note: each pipeline corresponds to a dist
 - **Reproducible pipelines** — standardise only, or chain standardisation with clumping, SuSiE / MultiSuSiE fine-mapping, BF-BF colocalisation, LDSC, or QTL MR.
 - **Reproducible by default** — containerised runtime, versioned reference data, and explicit completion markers per analysis run.
 
-If you use GeneHackman in published work, please cite the [Zenodo record](https://doi.org/10.5281/zenodo.10624713) and the application note (when available).
+### Citation
+
+If you use GeneHackman in published work, please cite the article:
+
+> Elmore AR, Sunderland N, Gaunt TR, Hemani G, Paternoster L. GeneHackman: a reproducible pipeline suite for multi-trait and cross-ancestry post-GWAS synthesis. *BMC Bioinformatics*. 2026. [doi:10.1186/s12859-026-06803-7](https://doi.org/10.1186/s12859-026-06803-7)
+
+```bibtex
+@article{Elmore2026GeneHackman,
+  title   = {GeneHackman: a reproducible pipeline suite for multi-trait and cross-ancestry post-GWAS synthesis},
+  author  = {Elmore, Andrew R. and Sunderland, Nicholas and Gaunt, Tom R. and Hemani, Gibran and Paternoster, Lavinia},
+  journal = {BMC Bioinformatics},
+  year    = {2026},
+  doi     = {10.1186/s12859-026-06803-7}
+}
+```
+
+To record the exact software version you ran, also give the release (e.g. `v1.2.0`) or the Docker tag (`mrcieu/genehackman:1.2.0`). Earlier releases are archived on [Zenodo](https://doi.org/10.5281/zenodo.10624712). In R, `citation("GeneHackman")` prints the reference.
 
 ## Available Pipelines
 
