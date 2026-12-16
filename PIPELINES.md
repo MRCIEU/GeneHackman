@@ -117,4 +117,4 @@ Fine-mapping completion markers:
 
 ---
 
-Pipeline DOI: [10.5281/zenodo.10624713](https://doi.org/10.5281/zenodo.10624713)
+Citation: Elmore et al. (2026), *BMC Bioinformatics*, [doi:10.1186/s12859-026-06803-7](https://doi.org/10.1186/s12859-026-06803-7). See [README.md](README.md#citation) for the full reference.

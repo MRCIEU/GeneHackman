@@ -1,1 +1,1 @@
-SUCCESS: All tests passed on branch: feature/1.2.0-revision-1
+SUCCESS: All tests passed on branch: feature/cite-bmc-bioinformatics

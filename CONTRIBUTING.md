@@ -443,7 +443,7 @@ gh release create v1.2.0 \
 `docker pull mrcieu/genehackman:1.2.0`
 
 ## Citation
-https://doi.org/10.5281/zenodo.10624713
+Elmore et al. (2026) BMC Bioinformatics. https://doi.org/10.1186/s12859-026-06803-7
 EOF
 )"
 ```
@@ -452,7 +452,7 @@ Or in the browser: **GitHub → Releases → Draft a new release** → choose ta
 
 ### 5. Zenodo archive
 
-The project is archived on Zenodo ([10.5281/zenodo.10624713](https://doi.org/10.5281/zenodo.10624713)). If the [Zenodo–GitHub integration](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content) is enabled for this repository, publishing the GitHub release should trigger a new Zenodo version automatically. Otherwise, upload the release manually on Zenodo and note the new version DOI in the GitHub release.
+The article ([doi:10.1186/s12859-026-06803-7](https://doi.org/10.1186/s12859-026-06803-7)) is what users cite. Each software release is also archived on Zenodo; the concept DOI [10.5281/zenodo.10624712](https://doi.org/10.5281/zenodo.10624712) always resolves to the latest version. `CITATION.cff` gives Zenodo the record's metadata and points GitHub's "Cite this repository" button at the article; update its `version` for each release. If the [Zenodo–GitHub integration](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content) is enabled for this repository, publishing the GitHub release should trigger a new Zenodo version automatically. Otherwise, upload the release manually on Zenodo and note the new version DOI in the GitHub release.
 
 ### After release
 

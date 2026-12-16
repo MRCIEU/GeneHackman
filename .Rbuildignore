@@ -19,3 +19,4 @@ venv
 ^\.cursorrules$
 ^tests/python$
 hf_data/
+^CITATION\.cff$

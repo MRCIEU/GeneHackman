@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use GeneHackman, please cite the article below."
+title: "GeneHackman"
+type: software
+version: 1.2.0
+license: GPL-3.0-or-later
+repository-code: "https://github.com/MRCIEU/GeneHackman"
+authors:
+  - family-names: Elmore
+    given-names: Andrew R.
+    orcid: "https://orcid.org/0000-0003-0292-447X"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.10624712
+    description: "Zenodo archive of all software releases"
+preferred-citation:
+  type: article
+  title: "GeneHackman: a reproducible pipeline suite for multi-trait and cross-ancestry post-GWAS synthesis"
+  journal: "BMC Bioinformatics"
+  year: 2026
+  doi: 10.1186/s12859-026-06803-7
+  url: "https://doi.org/10.1186/s12859-026-06803-7"
+  authors:
+    - family-names: Elmore
+      given-names: Andrew R.
+      orcid: "https://orcid.org/0000-0003-0292-447X"
+    - family-names: Sunderland
+      given-names: Nicholas
+      orcid: "https://orcid.org/0000-0003-3625-630X"
+    - family-names: Gaunt
+      given-names: Tom R.
+      orcid: "https://orcid.org/0000-0003-0924-3247"
+    - family-names: Hemani
+      given-names: Gibran
+      orcid: "https://orcid.org/0000-0003-0920-1055"
+    - family-names: Paternoster
+      given-names: Lavinia
+      orcid: "https://orcid.org/0000-0003-2514-0889"
